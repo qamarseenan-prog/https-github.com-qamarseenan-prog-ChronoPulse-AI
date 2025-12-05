@@ -1,0 +1,5 @@
+{
+  "name": "ChronoPulse AI",
+  "description": "A high-precision stopwatch with lap tracking and an AI-powered workout generator.",
+  "requestFramePermissions": []
+}
